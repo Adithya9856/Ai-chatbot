@@ -1,2 +1,7 @@
 .env
 virtual/
+__pycache__/
+*.pyc
+.env
+virtual/
+venv/
